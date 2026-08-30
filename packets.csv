@@ -1,4 +1,0 @@
-packet_id,member_id,diagnosis_code,procedure_code,provider_npi,clinical_notes,requested_service,urgency
-PA001,M1001,E11.9,J3490,1234567890,Patient has diabetes,Specialty Drug,Standard
-PA002,M1002,,J3490,1234567891,,Specialty Drug,Standard
-PA003,M1003,M54.5,72100,1234567892,Back pain treatment requested,Imaging,Urgent
